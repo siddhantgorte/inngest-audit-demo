@@ -1,0 +1,19 @@
+{
+  "name": "10-todo-inngest",
+  "version": "1.0.0",
+  "description": "A simple Node.js todo app demonstrating Inngest event handling with audit logging.",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "inngest": "^4.5.1"
+  }
+}
