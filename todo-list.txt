@@ -1,0 +1,7 @@
+Todo's for the repo
+
+1. Frontend
+2. Database
+3. Integrate GenAI
+4. Create Docker Image
+5. Host
